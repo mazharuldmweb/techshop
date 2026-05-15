@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar Part Start -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <div class="collapse navbar-collapse" id="navbarSupportedContent justify-content-between">
+                <div>
+                    <a href="../index.html">
+
+                        <img class="w-25 h-25" src="../Images/logo.png" alt="logo">
+                    </a>
+                </div>
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-5">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="Products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="About.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="Contact.html">Contact</a>
+                    </li>
+                </ul>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-cart-dash" viewBox="0 0 16 16">
+                    <path d="M6.5 7a.5.5 0 0 0 0 1h4a.5.5 0 0 0 0-1z" />
+                    <path
+                        d="M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1zm3.915 10L3.102 4h10.796l-1.313 7zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0m7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0" />
+                </svg>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar Part End -->
+
+
+
+    <!-- Page Header Start -->
+    <div class="container-fluid text-black py-5 mb-5">
+        <div class="container text-center py-5">
+
+            <!-- main heading -->
+            <h1 class="display-3 text-black fw-bold mb-3 animated slideInDown">Our Products</h1>
+
+            <!-- breadcrumb navigation -->
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center mb-0">
+                    <li class="breadcrumb-item"><a href="#" class="text-black-50 text-decoration-none">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#" class="text-black-50 text-decoration-none">Pages</a></li>
+                    <li class="breadcrumb-item text-black active" aria-current="page">Products</li>
+                </ol>
+            </nav>
+
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+
+
+    <!-- Filter Buttons Start -->
+    <div class="container my-5 text-center">
+        <div class="btn-group flex-wrap" role="group" aria-label="Product Filter">
+
+            <button type="button" class="btn btn-outline-primary px-4 py-2 active" data-filter="all">
+                All Products
+            </button>
+
+            <button type="button" class="btn btn-outline-primary px-4 py-2" data-filter="laptop">
+                Laptops
+            </button>
+
+            <button type="button" class="btn btn-outline-primary px-4 py-2" data-filter="phone">
+                Phones
+            </button>
+
+            <button type="button" class="btn btn-outline-primary px-4 py-2" data-filter="accessories">
+                Accessories
+            </button>
+
+        </div>
+    </div>
+    <!-- Filter Buttons End -->
+
+
+
+    <!-- Products Grid Start -->
+    <div class="container my-5">
+        <div class="row g-4">
+
+            <!-- Product 1: Laptop -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://picsum.photos/200/100" class="card-img-top" alt="Premium Laptop">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Premium Ultrabook</h5>
+                        <h6 class="text-primary fw-semibold mb-2">$1,199.00</h6>
+                        <p class="card-text text-muted flex-grow-1">High-performance laptop with modern processors,
+                            stunning display, and long battery life.</p>
+                        <a href="#" class="btn btn-primary w-100 mt-3">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2: Phone -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://picsum.photos/200/100" class="card-img-top" alt="Flagship Phone">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Flagship Smartphone</h5>
+                        <h6 class="text-primary fw-semibold mb-2">$899.00</h6>
+                        <p class="card-text text-muted flex-grow-1">Pro-grade camera setup, AMOLED screen, and
+                            lightning-fast 5G connectivity features.</p>
+                        <a href="#" class="btn btn-primary w-100 mt-3">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3: Accessories -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://picsum.photos/200/100" class="card-img-top" alt="Wireless Headphones">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">ANC Wireless Headphones</h5>
+                        <h6 class="text-primary fw-semibold mb-2">$249.00</h6>
+                        <p class="card-text text-muted flex-grow-1">Active noise cancelling headphones with deep bass
+                            and up to 40 hours of playback.</p>
+                        <a href="#" class="btn btn-primary w-100 mt-3">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4: Laptop -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://picsum.photos/200/100" class="card-img-top" alt="Gaming Laptop">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Pro Gaming Laptop</h5>
+                        <h6 class="text-primary fw-semibold mb-2">$1,599.00</h6>
+                        <p class="card-text text-muted flex-grow-1">Equipped with dedicated powerful graphics and high
+                            refresh rate gaming display.</p>
+                        <a href="#" class="btn btn-primary w-100 mt-3">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5: Phone -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://picsum.photos/200/100" class="card-img-top" alt="Mid-range Phone">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Slim Android Phone</h5>
+                        <h6 class="text-primary fw-semibold mb-2">$349.00</h6>
+                        <p class="card-text text-muted flex-grow-1">Great performance and battery balance in a slim,
+                            elegant daily-driver device.</p>
+                        <a href="#" class="btn btn-primary w-100 mt-3">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6: Accessories -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://picsum.photos/200/100" class="card-img-top" alt="Smart Watch">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Fitness Smartwatch</h5>
+                        <h6 class="text-primary fw-semibold mb-2">$199.00</h6>
+                        <p class="card-text text-muted flex-grow-1">Track workouts, heart rate, and notifications
+                            instantly with water resistance.</p>
+                        <a href="#" class="btn btn-primary w-100 mt-3">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 7: Laptop -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://picsum.photos/200/100" class="card-img-top" alt="Business Laptop">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Business Notebook</h5>
+                        <h6 class="text-primary fw-semibold mb-2">$999.00</h6>
+                        <p class="card-text text-muted flex-grow-1">Secure, lightweight, and durable laptop tailored for
+                            modern remote professionals.</p>
+                        <a href="#" class="btn btn-primary w-100 mt-3">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 8: Phone -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://picsum.photos/200/100" class="card-img-top" alt="Foldable Phone">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Foldable Next-Gen Phone</h5>
+                        <h6 class="text-primary fw-semibold mb-2">$1,799.00</h6>
+                        <p class="card-text text-muted flex-grow-1">Innovative folding display design for ultimate
+                            multitasking and cinematic viewing.</p>
+                        <a href="#" class="btn btn-primary w-100 mt-3">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 9: Accessories -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="https://picsum.photos/200/100" class="card-img-top" alt="Mechanical Keyboard">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Mechanical Keyboard</h5>
+                        <h6 class="text-primary fw-semibold mb-2">$129.00</h6>
+                        <p class="card-text text-muted flex-grow-1">RGB backlit mechanical keyboard with tactile
+                            switches for typing and gaming.</p>
+                        <a href="#" class="btn btn-primary w-100 mt-3">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- Products Grid End -->
+
+
+
+    <!-- Pagination Start -->
+    <nav aria-label="Product Page Navigation" class="my-5">
+        <ul class="pagination justify-content-center">
+
+            <!-- Previous Button -->
+            <li class="page-item disabled">
+                <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Previous</a>
+            </li>
+
+            <!-- Page Numbers -->
+            <li class="page-item active" aria-current="page">
+                <a class="page-link" href="#">1</a>
+            </li>
+            <li class="page-item">
+                <a class="page-link" href="#">2</a>
+            </li>
+            <li class="page-item">
+                <a class="page-link" href="#">3</a>
+            </li>
+
+            <!-- Next Button -->
+            <li class="page-item">
+                <a class="page-link" href="#">Next</a>
+            </li>
+
+        </ul>
+    </nav>
+    <!-- Pagination End -->
+
+
+
+    <!-- Footer Part Start -->
+    <section>
+        <div class="b-example-divider"></div>
+        <div class="container">
+            <footer class="py-5">
+                <div class="row">
+                    <div class="col-6 col-md-2 mb-3">
+                        <h5>Section</h5>
+                        <ul class="nav flex-column">
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a>
+                            </li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a>
+                            </li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-md-2 mb-3">
+                        <h5>Section</h5>
+                        <ul class="nav flex-column">
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a>
+                            </li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a>
+                            </li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-6 col-md-2 mb-3">
+                        <h5>Section</h5>
+                        <ul class="nav flex-column">
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a>
+                            </li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a>
+                            </li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li>
+                            <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-5 offset-md-1 mb-3">
+                        <form>
+                            <h5>Subscribe to our newsletter</h5>
+                            <p>Monthly digest of what's new and exciting from us.</p>
+                            <div class="d-flex flex-column flex-sm-row w-100 gap-2"> <label for="newsletter1"
+                                    class="visually-hidden">Email address</label> <input id="newsletter1" type="email"
+                                    class="form-control" placeholder="Email address"> <button class="btn btn-primary"
+                                    type="button">Subscribe</button> </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top">
+                    <p>&copy; 2025 Company, Inc. All rights reserved.</p>
+                    <ul class="list-unstyled d-flex">
+                        <li class="ms-3"><a class="link-body-emphasis" href="#" aria-label="Instagram"><svg class="bi"
+                                    width="24" height="24">
+                                    <use xlink:href="#instagram"></use>
+                                </svg></a></li>
+                        <li class="ms-3"><a class="link-body-emphasis" href="#" aria-label="Facebook"><svg class="bi"
+                                    width="24" height="24" aria-hidden="true">
+                                    <use xlink:href="#facebook"></use>
+                                </svg></a></li>
+                    </ul>
+                </div>
+            </footer>
+    </section>
+    <!-- Footer Part End -->
+
+
+
+    <script src="../js/bootstrap.bundle.js"></script>
+</body>
+
+</html>
